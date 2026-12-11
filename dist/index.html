@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111411">
+  <meta name="description" content="Lingling Wang's position on creative collaboration with AI: trust, control, and responsibility, examined through three Vibe Coding experiments.">
+  <title>Trust takes more than code | Lingling Wang</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#position">Skip to my position</a>
+  <header class="header wrap">
+    <a class="identity" href="#home" aria-label="Lingling Wang, back to top">Lingling Wang<span>Creative collaboration with AI</span></a>
+    <nav aria-label="Main navigation"><a href="#position">Position</a><a href="#experiments">Experiments</a><a href="#trace">Git trace</a><a href="#readings">Readings</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <h1 id="hero-title">Trust takes<br>more than code.</h1>
+      <div class="hero-bottom"><p>A position portfolio on trust, control, and responsibility in creative AI collaboration.</p><a class="button" href="#experiments">Explore the evidence</a></div>
+      <div class="hero-note"><span>Six weeks of Vibe Coding</span><span>A position in progress, by Lingling Wang</span></div>
+    </section>
+
+    <section class="position section" id="position" aria-labelledby="position-title">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="position-title">My position</h2><p>Prototype quickly. Give trust slowly.</p></div>
+        <p class="position-statement reveal">AI makes it easier to build something convincing. That makes it more important to ask what I am trusting.</p>
+        <div class="position-columns"><p class="reveal">I want AI in my creative process. It helps me see possibilities and make ideas testable. But a convincing result does not establish understanding, and a polished interface does not establish a working system.</p><p class="reveal">My responsibility is to question the assumptions, test the experience, and decide what the work should do. Control is shared and sometimes difficult to see. That is a reason for closer attention.</p></div>
+      </div>
+    </section>
+
+    <section class="experiments wrap section" id="experiments" aria-labelledby="experiments-title">
+      <div class="section-heading"><h2 id="experiments-title">Where trust gets tested</h2><p>Three experiments changed what I ask of AI.</p></div>
+      <div class="experiment-index">
+        <a href="#adopting"><span>Adopting My Human</span><span>Who sets the feeling?</span></a>
+        <a href="#friendzone"><span>Frienzone</span><span>What actually works?</span></a>
+        <a href="#arcade"><span>Finger Arcade</span><span>Who judges the play?</span></a>
+      </div>
+
+      <article class="case pet-case" id="adopting" aria-labelledby="pet-title">
+        <div class="case-heading"><h3 id="pet-title">Adopting My Human</h3><p>A pet’s-eye view of an ordinary day.</p></div>
+        <div class="pet-gallery">
+          <figure class="reveal"><img src="assets/adopting-my-human-kitchen.jpg" width="386" height="838" alt="Adopting My Human illustrated kitchen seen from a cat's low viewpoint" loading="lazy"><figcaption>The illustrated kitchen</figcaption></figure>
+          <figure class="reveal"><img src="assets/adopting-my-human-breakfast.jpg" width="386" height="838" alt="Breakfast mini-game with paw-based food selection" loading="lazy"><figcaption>Touch becomes an action</figcaption></figure>
+          <figure class="reveal"><img src="assets/adopting-my-human-rain-room.jpg" width="386" height="838" alt="Storybook rain room with cat paw interaction controls" loading="lazy"><figcaption>A room becomes a feeling</figcaption></figure>
+          <div class="gallery-argument reveal"><p>Realism<br>lost warmth.</p><p>The 3D house allowed movement, but felt cold and sometimes frightening. The direction changed to illustrated rooms because the emotion mattered more than realism.</p></div>
+        </div>
+        <div class="case-analysis"><div class="analysis-main"><p>AI could generate a house. It could not tell me whether that house felt like home. I had to keep returning to the relationship I wanted the player to experience.</p><details><summary>See the decisions in Git</summary><ol class="commit-list"><li><a href="https://github.com/mwllng/adopting-my-human/commit/3552a52" target="_blank" rel="noopener">3552a52</a><span>Cozy iOS direction</span></li><li><a href="https://github.com/mwllng/adopting-my-human/commit/8c6d90f" target="_blank" rel="noopener">8c6d90f</a><span>First-person 3D house</span></li><li><a href="https://github.com/mwllng/adopting-my-human/commit/ebbde7a" target="_blank" rel="noopener">ebbde7a</a><span>Storybook world replaces 3D</span></li><li><a href="https://github.com/mwllng/adopting-my-human/commit/9b583b8" target="_blank" rel="noopener">9b583b8</a><span>Distinct mini-games for pet actions</span></li></ol><p class="small">October 23 to 27, 2026. Repository access required.</p></details></div><aside class="reading-connection"><h4>Reading with Hayles</h4><p>Hayles describes control as distributed across a cognitive assemblage. That helps me see how AI’s available images, formats, and prototypes shaped the directions I considered. Making the final decision did not mean I had independently defined every possibility.</p><a href="#reading-hayles">Reading reference</a></aside></div>
+      </article>
+    </section>
+
+    <section class="friend-field section" aria-labelledby="friend-title">
+      <article class="wrap case" id="friendzone">
+        <div class="case-heading"><h3 id="friend-title">Frienzone</h3><p>A nearby friend lights up. But are they really there?</p></div>
+        <div class="friend-layout"><div class="friend-copy"><p class="case-claim reveal">A convincing demo.</p><p class="reveal">I could tap through the app on a phone and refine its hand-drawn style. Yet nearby discovery and friend invitations were simulated. Real friend connections and backend distance matching still needed to be built.</p><p class="reveal">The question shifted from “Does it look right?” to “What evidence would show that two people can actually use it together?”</p><a class="text-link" href="https://github.com/mwllng/friendzone/commit/f3b3ba5" target="_blank" rel="noopener">Inspect the pushed prototype</a><p class="small">f3b3ba5, November 11, 2026. Private repository.</p></div><div class="friend-images"><figure class="reveal"><img src="assets/friendzone-map.jpg" width="386" height="838" alt="Frienzone map prototype showing nearby friend circles" loading="lazy"><figcaption>Nearby discovery</figcaption></figure><figure class="reveal"><img src="assets/friendzone-meetup.jpg" width="386" height="838" alt="Frienzone Meetup Shake prototype listing potential friends" loading="lazy"><figcaption>Simulated meetup flow</figcaption></figure></div></div>
+        <aside class="reading-band"><h4>Reading with Turing</h4><p>Turing makes an abstract question testable by changing the question. My journal asks what that test might leave out. Here, a convincing interaction tested the interface; it did not test whether a real social connection existed.</p><a href="#reading-turing">Reading reference</a></aside>
+      </article>
+    </section>
+
+    <section class="wrap section arcade-section" aria-labelledby="arcade-title">
+      <article class="case" id="arcade">
+        <div class="case-heading"><h3 id="arcade-title">Finger Arcade</h3><p>When implementing the request interrupts the experience.</p></div>
+        <div class="arcade-layout"><figure class="arcade-image reveal"><img src="assets/finger-arcade.jpg" width="650" height="800" alt="Finger Arcade brick breaker with blocks, paddle, and webcam-based hand tracking" loading="lazy"><figcaption>The brick-breaker prototype after the pivot</figcaption></figure><div class="arcade-copy"><p class="case-claim reveal">Working code.<br>Broken play.</p><p class="reveal">My camera-controlled cat’s cradle could advance without an intentional gesture. Saving a completed pattern froze it. AI had implemented a feature, but the result interrupted the play I wanted.</p><p class="reveal">I switched to brick breaker, where moving a finger had a clearer relationship to moving a paddle. Tracking still needed work. Playing the prototype exposed problems that a feature list could hide.</p><a class="button" href="https://fanhuasheng-strings-lingling.linglingwang831.chatgpt.site" target="_blank" rel="noopener">Play the prototype</a></div></div>
+        <div class="case-analysis"><div class="analysis-main"><p>My job was to notice what felt wrong and explain the intention behind a request. “Save a pattern” was too narrow a specification for “let play continue.”</p><details><summary>See the pivot in Git</summary><ol class="commit-list"><li><a href="https://github.com/mwllng/finger-arcade/commit/ba960d5eee1e6e1cb6e2a49770380b14f9197250" target="_blank" rel="noopener">ba960d5</a><span>Camera-controlled cat’s cradle</span></li><li><a href="https://github.com/mwllng/finger-arcade/commit/c2618bba90419cfd8263edf37ffa5e392acb3b6c" target="_blank" rel="noopener">c2618bb</a><span>Pivot to brick breaker</span></li><li><a href="https://github.com/mwllng/finger-arcade/commit/0bd9672afee50e3c6a69b4fb780d82932368c558" target="_blank" rel="noopener">0bd9672</a><span>Track the index fingertip</span></li></ol><p class="small">November 19, 2026. Private source. The playable Site is linked above.</p></details></div><aside class="reading-connection"><h4>Reading with Weizenbaum</h4><p>Weizenbaum asks whether a task should be delegated, even when a computer can perform it. In my project, generating code was useful. Deciding whether the interaction made sense still required testing, judgment, and responsibility.</p><a href="#reading-weizenbaum">Reading reference</a></aside></div>
+      </article>
+    </section>
+
+    <section class="trace-field section" id="trace" aria-labelledby="trace-title">
+      <div class="wrap"><div class="section-heading"><h2 id="trace-title">Follow the changes</h2><p>Open a project to inspect its trail.</p></div><p class="trace-intro">The three experiments carry my argument. This archive traces only the six projects documented in my slide deck.</p>
+      <div class="trace-list" id="trace-list">
+        <details><summary><span>Adopting My Human</span><span>Emotion changes the direction</span></summary><div class="trace-detail"><img src="assets/adopting-my-human-personalization.jpg" width="386" height="838" alt="Adopting My Human personalization screen" loading="lazy"><div><p>Web narrative, 3D house, felt world, then illustrated iOS rooms. October 23 to 27, 2026.</p><p>The Git history records changes in form. The design journal explains the emotional reason for them.</p><a href="https://github.com/mwllng/adopting-my-human" target="_blank" rel="noopener">GitHub source</a><span class="access">Private repository</span></div></div></details>
+        <details><summary><span>Terra</span><span>Vision becomes a workflow</span></summary><div class="trace-detail"><img src="assets/terra-garden-planner.jpg" width="1200" height="700" alt="Terra garden planner with editable garden, design controls, and estimate" loading="lazy"><div><p>A garden-planning website for first-time homeowners. October 29 to November 3, 2026.</p><p>9cdbea0 begins the prototype. Later commits develop a three-layer studio and a nine-stage care workflow; 37784cd publishes to GitHub Pages.</p><a href="https://mwllng.github.io/terra-garden-builder/?release=085#home" target="_blank" rel="noopener">Open Terra</a><a href="https://github.com/mwllng/terra-garden-builder" target="_blank" rel="noopener">GitHub source</a></div></div></details>
+        <details><summary><span>Frienzone</span><span>Interface and infrastructure diverge</span></summary><div class="trace-detail"><img src="assets/friendzone-profile.jpg" width="386" height="838" alt="Frienzone profile and nearby discovery toggle" loading="lazy"><div><p>The deck calls it “Frienzone”; the repository is “friendzone.”</p><p>The pushed prototype at f3b3ba5 documents simulated nearby friends and invitations. Its appearance should be read alongside that limitation.</p><a href="https://github.com/mwllng/friendzone" target="_blank" rel="noopener">GitHub source</a><span class="access">Private repository</span></div></div></details>
+        <details><summary><span>Lightbulb of Saving</span><span>The data determines the claim</span></summary><div class="trace-detail"><img src="assets/lightbulb-of-saving.jpg" width="900" height="900" alt="The time of light data sculpture comparing LED carbon payback across electricity grids" loading="lazy"><div><p>The deck’s LED question developed into “The time of light,” a data sculpture of carbon payback across 27 U.S. grid regions.</p><p>8e3fc62, November 12, 2026. The repository contains the model, data, and render, rather than a live web app.</p><a href="https://github.com/mwllng/ledbulb" target="_blank" rel="noopener">GitHub source</a><span class="access">Private repository</span></div></div></details>
+        <details><summary><span>Finger Arcade</span><span>A simpler movement makes sense</span></summary><div class="trace-detail"><img src="assets/finger-arcade.jpg" width="650" height="800" alt="Finger Arcade interface" loading="lazy"><div><p>The source retains the path from camera-controlled string figures to finger-controlled brick breaker.</p><p>The local folder name, fanhuasheng, and original Site address preserve the earlier cat’s-cradle concept.</p><a href="https://github.com/mwllng/finger-arcade" target="_blank" rel="noopener">GitHub source</a><a href="https://fanhuasheng-strings-lingling.linglingwang831.chatgpt.site" target="_blank" rel="noopener">Play the prototype</a><span class="access">Private source, hosted prototype</span></div></div></details>
+        <details><summary><span>Everglow</span><span>A small act of care becomes visible</span></summary><div class="trace-detail"><img src="assets/everglow-christmas-tree.jpg" width="1200" height="700" alt="Everglow Christmas tree with personal ornaments and messages" loading="lazy"><div><p>A Christmas tree holding messages, memories, and wishes for growth.</p><p>Local Git history records the prototype. No GitHub remote was configured in the inspected checkout, so this trace does not label it as pushed to GitHub.</p><span class="access">Local Git history</span></div></div></details>
+      </div></div>
+    </section>
+
+    <section class="wrap section readings" id="readings" aria-labelledby="readings-title"><div class="section-heading"><h2 id="readings-title">The readings push back</h2><p>Theory changes what counts as evidence.</p></div>
+      <div class="reading-list"><article id="reading-hayles"><h3>N. Katherine Hayles</h3><p>Bacteria to AI, 2025. “An Integrated Cognitive Framework,” p. 15.</p><p>Distributed control complicates the comforting idea that I set the goal and AI merely executes it. The options a system offers can also reshape my goal.</p><a href="https://academic.oup.com/chicago-scholarship-online/book/61133/chapter-abstract/532305748" target="_blank" rel="noopener">Read the publisher’s chapter record</a></article><article id="reading-turing"><h3>Alan Turing</h3><p>Computing Machinery and Intelligence, 1950, p. 434.</p><p>A test makes a question actionable, but also sets the limits of the evidence. My Frienzone demo showed an interaction, without demonstrating a functioning network.</p><a href="https://www.cs.toronto.edu/~frank/csc2501/Readings/R1_Turing/Turing-1950.pdf" target="_blank" rel="noopener">Read the original paper</a></article><article id="reading-weizenbaum"><h3>Joseph Weizenbaum</h3><p>Computer Power and Human Reason, 1976, preface, p. x.</p><p>Technical ability does not settle what responsibility to delegate. The warning extends beyond code: I must also question the trust a convincing system invites.</p><a href="https://reneberger.hommereseau.ch/pdf/weizenbaum.pdf" target="_blank" rel="noopener">Read the original text</a></article></div>
+      <p class="source-note">Project images and journal evidence come from my Vibe Coding Slide Deck. The connections between making and reading are a synthesis of those reflections, developed with AI assistance. Git records were checked against the repositories and local history on December 11, 2026.</p>
+    </section>
+
+    <section class="closing section" aria-labelledby="closing-title"><div class="wrap"><h2 id="closing-title">Keep judgment<br>in the loop.</h2><p>I can share the making with AI. I still have to ask what works, whose experience matters, and what I am willing to trust.</p><a class="button" href="#position">Return to my position</a></div></section>
+  </main>
+  <footer class="wrap"><span>Lingling Wang</span><p>Position portfolio for Vibe Coding<br>Independent project, December 2026</p><a href="#home">Back to top</a></footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+.DS_Store
+.taste-skill/
+.hallmark/
+node_modules/
+output/

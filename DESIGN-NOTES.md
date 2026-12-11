@@ -1,0 +1,37 @@
+# Design and verification notes
+
+Audience: classmates, instructor, and later portfolio visitors. Goal: inspect an argument about creative AI collaboration, with verifiable project evidence.
+
+Inventory: Levi's pet-level perspective; cold 3D home; warm storybook rooms; distinct pet mini-games; hand-drawn friend map; simulated invitations; stalled string patterns; finger-controlled paddle; carbon-payback sculpture; garden cost model; browser-local Christmas memories; actual Git milestones.
+
+Argument: convincing output makes evaluation more important → emotional intention requires judgment → visible flow does not demonstrate infrastructure → completed features can break an experience → distributed control does not remove responsibility.
+
+Direction: initial Contact Sheet draw, seed 496696812, was replaced because the supplied material contains 12 useful images, fewer than the 20–24 the composition requires. The Type and Nothing Else direction, seed 2043712959, supplies the large statement opening and varied typographic sections. Switzer and the soot/lime palette from the first draw were retained for the requested Vibe Coding tone. A split-color overlapping headline was omitted because it obscured the argument's plain reading. No stock photography, generated illustration, or substitute visual proof was used.
+
+Idea: the user's actual reversals in design become a visible evidence trail. Live interaction: inspect each project's Git history and distinguish a polished artifact from what its source establishes.
+
+## Final critique
+
+ROUND 2
+
+Seen in one second: Trust takes more than code.
+
+Idea (one sentence): Read the creative decisions behind the convincing output.
+
+Live thing: expandable project and commit evidence, with keyboard access.
+
+Layout words by section: hero=poster / position=color statement / experiments=index and screenshots / Frienzone=offset paired portraits / arcade=image and argument / trace=disclosure ledger / readings=reference columns / close=color statement.
+
+Scores: design 7.7; usability 8.0; creativity 7.4; content 8.3; weighted overall 7.8.
+
+Caps applied: none for correctness; actual figcaptions are retained despite a false-positive eyebrow heuristic.
+
+Top three problems addressed:
+
+1. Desktop case statements wrapped to three lines; shortened the statements while keeping their supporting evidence.
+2. Mobile type used too many sizes; consolidated secondary styles around shared lead, body, small, and heading roles.
+3. Closing paragraph left unused width; placed the return action at the opposite edge while preserving full-width display type.
+
+Remaining warnings defended: no video was supplied and unrelated footage would not support the argument; actual screenshots establish the visual evidence. Switzer deliberately retains the first draw's type. Caption and header spacing preserve image attribution and project orientation. Repeated disclosure rows are a functional archive, not promotional cards. The extended word budget is necessary for the requested academic synthesis, while archive detail stays collapsed by default.
+
+Image provenance: all 12 JPGs in dist/assets were extracted directly from Lingling Wang's supplied Vibe Coding Slide Deck. No found-photo licenses or stand-ins apply. Project screenshot provenance is also stated on the page.
