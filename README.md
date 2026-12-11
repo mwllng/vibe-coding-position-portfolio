@@ -2,6 +2,14 @@
 
 Independent Vibe Coding position portfolio by Lingling Wang. This is a separate static Site, with its own repository and hosting identity. It does not change or deploy the surrounding personal portfolio.
 
+## Public links
+
+- Website: https://mwllng.github.io/vibe-coding-position-portfolio/
+- Source: https://github.com/mwllng/vibe-coding-position-portfolio
+- Sites-hosted copy: https://lingling-vibe-position.linglingwang831.chatgpt.site
+
+GitHub Pages publishes the checked-in `dist/` directory automatically when `main` changes. The same workflow can be run manually from the Actions tab. No build or dependency installation is needed.
+
 ## Local preview
 
 Serve `dist/` with any static HTTP server, for example `python3 -m http.server 4381 --directory dist`. The page also opens directly from `dist/index.html`.
