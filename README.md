@@ -18,6 +18,8 @@ The owner explicitly authorized making Everglow's hosted Site public for classma
 
 ## Interaction and access
 
+All five featured projects share one layout in `dist/projects.css`: title and description, screenshot stage on the left, reflection and project action on the right, then a matching two-column context area. On phones, every project follows the same stacked reading order. Images use `object-fit: contain` to preserve the full interface. The project order matches the index.
+
 Native `details` elements expose Git milestones and project history without JavaScript. The small script keeps only one project archive entry open at a time. All content remains available if scripting is disabled. Reduced motion is respected.
 
 `.openai/hosting.json` declares this standalone Site and the static output directory. To incorporate the page into another portfolio later, copy the self-contained `dist/` files and update relative asset paths as appropriate; do not reuse this Site's project ID.

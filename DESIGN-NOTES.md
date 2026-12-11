@@ -41,3 +41,13 @@ Image provenance: all 12 JPGs in dist/assets were extracted directly from Lingli
 Added visible Terra Garden Planner and Everglow Christmas Tree sections, each with a linked screenshot, short journal synthesis, and a direct website action. The original three argument cases and their reading connections remain intact. Made the pet iOS source link prominent and clarified the Friendzone link as private app source. Verified Terra's public GitHub Pages destination and Finger Arcade's public hosted Site. Everglow's hosted destination was verified through its Sites identity; its access label follows the current audience. Source privacy was preserved.
 
 Browser inspection of the revised page at 1440, 768, and 390 pixels reports 0 FAIL with real figure captions permitted. The new sections were visually reviewed at all three widths. All internal targets, local assets, and the five featured project destinations were checked.
+
+## Consistent project sections
+
+The author requested similar layouts across every project, superseding the earlier direction's preference for varied section compositions. All five cases now share a heading, fixed-height contain-fit screenshot stage on the left, insight and reflection on the right, project actions and access status, and a two-column reflection/context footer. The order is Adopting My Human, Terra, Frienzone, Finger Arcade, Everglow, matching the index. Frienzone's standalone light background, staggered screenshots, Terra's full-width image, and the unique pet/Christmas arrangements were removed from the markup.
+
+The complete project screenshots, live destinations, private repository labels, reading connections, and commit evidence remain available. Garden and Everglow use a position connection in the shared footer rather than inventing new reading evidence. Phone layouts share the same title, image, copy, action, and context order.
+
+Verification: source lint 0 FAIL/0 WARN; browser inspection at 1440, 768, and 390 pixels 0 FAIL with genuine captions permitted. All project-containing screenshot sheets were reviewed. The remaining scanner warnings for repeated rows and modest motion are accepted in service of the author's requested regularity; unchanged typography/video warnings are documented above.
+
+Final critique: design 7.8, usability 8.2, creativity 7.0, content 8.4, weighted overall 7.8. The page now favors comparison and predictable reading over layout variation. Landscape screenshots retain breathing room inside the common media stage to keep all original interfaces visible.
