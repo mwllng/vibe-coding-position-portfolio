@@ -51,3 +51,11 @@ The complete project screenshots, live destinations, private repository labels, 
 Verification: source lint 0 FAIL/0 WARN; browser inspection at 1440, 768, and 390 pixels 0 FAIL with genuine captions permitted. All project-containing screenshot sheets were reviewed. The remaining scanner warnings for repeated rows and modest motion are accepted in service of the author's requested regularity; unchanged typography/video warnings are documented above.
 
 Final critique: design 7.8, usability 8.2, creativity 7.0, content 8.4, weighted overall 7.8. The page now favors comparison and predictable reading over layout variation. Landscape screenshots retain breathing room inside the common media stage to keep all original interfaces visible.
+
+## Assignment hierarchy and synthesis
+
+The author approved separating three selected experiments from additional work. The argument now uses Adopting My Human, Frienzone, and Finger Arcade as its three core cases. A cross-project synthesis connects them to Hayles, Turing, and Weizenbaum before the reading references. Terra and Everglow retain their complete shared-layout presentations and project links in an Additional experiments section. The six-project Git trace is a source appendix.
+
+The synthesis was drafted from documented decisions and the author's chosen emphasis on trust, control, and responsibility. It adds no new experience or outcome. The visible AI-assistance note remains. Authorship and genuine endorsement of the position require the author's own review and cannot be certified by a layout or content check.
+
+Verified three primary cases, three reading records, two additional projects, unique IDs, valid internal anchors, and existing local assets. Browser inspection at 1440, 768, and 390 pixels reports 0 FAIL with genuine figure captions permitted; remaining style warnings are unchanged from the preceding common-layout review.

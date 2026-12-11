@@ -8,7 +8,7 @@ Serve `dist/` with any static HTTP server, for example `python3 -m http.server 4
 
 ## Content
 
-The argument examines trust, distributed control, and responsibility through Adopting My Human, Frienzone, and Finger Arcade. Each case connects making to Hayles, Turing, or Weizenbaum. Terra Garden Planner and Everglow Christmas Tree also have prominent project sections with screenshots, journal context, and links to their original websites. The source archive covers only the six original projects in the supplied Vibe Coding Slide Deck. The Boat, Hollow, and Before Your Eyes are inspirations rather than the author's Git projects and are not included as project evidence.
+The argument examines trust, distributed control, and responsibility through three selected experiments: Adopting My Human, Frienzone, and Finger Arcade. Each case connects making to Hayles, Turing, or Weizenbaum. A synthesis section connects the three cases and readings into one position. Terra Garden Planner and Everglow Christmas Tree remain in a separate Additional experiments section, after the argument and readings, with the same layout, screenshots, journal context, and live links. The source appendix covers only the six original projects in the supplied Vibe Coding Slide Deck. The Boat, Hollow, and Before Your Eyes are inspirations rather than the author's Git projects and are not included as project evidence.
 
 Screenshots were extracted from the supplied PDF. Text synthesizes the author's journals and recorded design decisions, with AI assistance and the author's stated preference for a more cautious position. No user testing outcomes or product adoption claims are inferred. Review first-person prose before submitting as coursework.
 
@@ -18,7 +18,7 @@ The owner explicitly authorized making Everglow's hosted Site public for classma
 
 ## Interaction and access
 
-All five featured projects share one layout in `dist/projects.css`: title and description, screenshot stage on the left, reflection and project action on the right, then a matching two-column context area. On phones, every project follows the same stacked reading order. Images use `object-fit: contain` to preserve the full interface. The project order matches the index.
+All five project presentations share one layout in `dist/projects.css`: title and description, screenshot stage on the left, reflection and project action on the right, then a matching two-column context area. Three selected experiments form the main evidence; two additional experiments follow the synthesis and readings. On phones, every project follows the same stacked reading order. Images use `object-fit: contain` to preserve the full interface. The main evidence index links only the three selected cases.
 
 Native `details` elements expose Git milestones and project history without JavaScript. The small script keeps only one project archive entry open at a time. All content remains available if scripting is disabled. Reduced motion is respected.
 
