@@ -35,3 +35,9 @@ Top three problems addressed:
 Remaining warnings defended: no video was supplied and unrelated footage would not support the argument; actual screenshots establish the visual evidence. Switzer deliberately retains the first draw's type. Caption and header spacing preserve image attribution and project orientation. Repeated disclosure rows are a functional archive, not promotional cards. The extended word budget is necessary for the requested academic synthesis, while archive detail stays collapsed by default.
 
 Image provenance: all 12 JPGs in dist/assets were extracted directly from Lingling Wang's supplied Vibe Coding Slide Deck. No found-photo licenses or stand-ins apply. Project screenshot provenance is also stated on the page.
+
+## Project-link update
+
+Added visible Terra Garden Planner and Everglow Christmas Tree sections, each with a linked screenshot, short journal synthesis, and a direct website action. The original three argument cases and their reading connections remain intact. Made the pet iOS source link prominent and clarified the Friendzone link as private app source. Verified Terra's public GitHub Pages destination and Finger Arcade's public hosted Site. Everglow's hosted destination was verified through its Sites identity; its access label follows the current audience. Source privacy was preserved.
+
+Browser inspection of the revised page at 1440, 768, and 390 pixels reports 0 FAIL with real figure captions permitted. The new sections were visually reviewed at all three widths. All internal targets, local assets, and the five featured project destinations were checked.

@@ -8,11 +8,11 @@ Serve `dist/` with any static HTTP server, for example `python3 -m http.server 4
 
 ## Content
 
-The argument examines trust, distributed control, and responsibility through Adopting My Human, Frienzone, and Finger Arcade. Each case connects making to Hayles, Turing, or Weizenbaum. The source archive covers only the six original projects in the supplied Vibe Coding Slide Deck. The Boat, Hollow, and Before Your Eyes are inspirations rather than the author's Git projects and are not included as project evidence.
+The argument examines trust, distributed control, and responsibility through Adopting My Human, Frienzone, and Finger Arcade. Each case connects making to Hayles, Turing, or Weizenbaum. Terra Garden Planner and Everglow Christmas Tree also have prominent project sections with screenshots, journal context, and links to their original websites. The source archive covers only the six original projects in the supplied Vibe Coding Slide Deck. The Boat, Hollow, and Before Your Eyes are inspirations rather than the author's Git projects and are not included as project evidence.
 
 Screenshots were extracted from the supplied PDF. Text synthesizes the author's journals and recorded design decisions, with AI assistance and the author's stated preference for a more cautious position. No user testing outcomes or product adoption claims are inferred. Review first-person prose before submitting as coursework.
 
-Four linked GitHub repositories are private; their visibility has not changed. The argument includes readable summaries so it does not depend on source access. Everglow was found in local Git history without a configured remote and is labeled accordingly.
+Four linked GitHub repositories are private; their visibility has not changed. The argument includes readable summaries so it does not depend on source access. Everglow's original hosted Site was located separately from its local Git history, which has no configured remote. Hosted access and browser-local memory persistence are labeled on the page.
 
 ## Interaction and access
 
