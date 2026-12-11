@@ -14,6 +14,8 @@ Screenshots were extracted from the supplied PDF. Text synthesizes the author's 
 
 Four linked GitHub repositories are private; their visibility has not changed. The argument includes readable summaries so it does not depend on source access. Everglow's original hosted Site was located separately from its local Git history, which has no configured remote. Hosted access and browser-local memory persistence are labeled on the page.
 
+The owner explicitly authorized making Everglow's hosted Site public for classmates on December 11, 2026. Its source and browser-local persistence model were not changed.
+
 ## Interaction and access
 
 Native `details` elements expose Git milestones and project history without JavaScript. The small script keeps only one project archive entry open at a time. All content remains available if scripting is disabled. Reduced motion is respected.
